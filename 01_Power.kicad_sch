@@ -2872,7 +2872,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "034e9883-65d2-436d-870b-e8251e1c5829")
-		(property "Reference" "R4"
+		(property "Reference" "R204"
 			(at 195.58 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2894,7 +2894,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 191.262 44.45 90)
 			(hide yes)
 			(show_name no)
@@ -2940,6 +2940,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "R204")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -2954,7 +2960,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0a823844-9370-4092-b1d5-7baa5e1ef312")
-		(property "Reference" "C8"
+		(property "Reference" "C208"
 			(at 270.51 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2976,7 +2982,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 267.6652 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -3022,6 +3028,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "C208")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3035,7 +3047,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d7f5412-c94a-41a1-a24a-00b753f86104")
-		(property "Reference" "C3"
+		(property "Reference" "C205"
 			(at 182.88 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3057,7 +3069,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 180.0352 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -3103,6 +3115,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "C205")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3117,7 +3135,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "15770a45-d78f-4364-b813-57d7c5eb7238")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR0204"
 			(at 83.82 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -3181,6 +3199,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "#PWR0204")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3195,7 +3219,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "19fb9196-1426-4b90-9b94-548befba5641")
-		(property "Reference" "C6"
+		(property "Reference" "C206"
 			(at 187.96 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3217,7 +3241,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 185.1152 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3263,6 +3287,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "C206")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3276,7 +3306,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a499b60-4db7-41df-86f5-9f86447a3d62")
-		(property "Reference" "R2"
+		(property "Reference" "R202"
 			(at 109.22 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3298,7 +3328,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 104.902 39.37 90)
 			(hide yes)
 			(show_name no)
@@ -3344,6 +3374,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "R202")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3358,7 +3394,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "227b2300-ed89-46bf-9d5a-b19db2183902")
-		(property "Reference" "R3"
+		(property "Reference" "R203"
 			(at 109.22 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3380,7 +3416,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 104.902 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -3426,6 +3462,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "R203")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3440,7 +3482,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3bc06e57-ca3b-4281-b9a1-f9660010e451")
-		(property "Reference" "R5"
+		(property "Reference" "R205"
 			(at 195.58 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3462,7 +3504,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 191.262 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -3508,6 +3550,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "R205")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3522,7 +3570,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d53065a-211b-4de4-9f95-984b7684c875")
-		(property "Reference" "#FLG03"
+		(property "Reference" "#FLG0203"
 			(at 196.85 36.195 0)
 			(hide yes)
 			(show_name no)
@@ -3586,6 +3634,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "#FLG0203")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3600,7 +3654,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4148d4af-6829-4696-afa7-05eec83d8816")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR0206"
 			(at 128.27 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3664,6 +3718,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "#PWR0206")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3678,7 +3738,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "44ef42e8-400a-460d-a332-ac22d04390d0")
-		(property "Reference" "Q101"
+		(property "Reference" "Q201"
 			(at 46.99 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3749,7 +3809,7 @@
 			)
 			(project "submarine"
 				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
-					(reference "Q101")
+					(reference "Q201")
 					(unit 1)
 				)
 			)
@@ -3767,7 +3827,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "59094a79-1d26-4808-aef7-9efd1debbbdf")
-		(property "Reference" "L1"
+		(property "Reference" "L201"
 			(at 156.21 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3833,6 +3893,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "L201")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3847,7 +3913,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5cfc0c79-7f43-41a2-86bf-8c1d4a4106c6")
-		(property "Reference" "R6"
+		(property "Reference" "R206"
 			(at 195.58 63.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3869,7 +3935,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 191.262 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -3915,6 +3981,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "R206")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3929,7 +4001,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "629ee208-1011-4777-b7fd-82b189654881")
-		(property "Reference" "C2"
+		(property "Reference" "C204"
 			(at 167.64 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3951,7 +4023,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 164.7952 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -3997,6 +4069,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "C204")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4011,7 +4089,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "64c90bda-9a95-4f9e-98a2-cb534cb6e661")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR0207"
 			(at 179.07 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4075,6 +4153,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "#PWR0207")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4089,7 +4173,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67c326d8-5eb9-42e4-8284-4568d4831d38")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR0201"
 			(at 54.61 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4156,7 +4240,7 @@
 			)
 			(project "submarine"
 				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
-					(reference "#PWR02")
+					(reference "#PWR0201")
 					(unit 1)
 				)
 			)
@@ -4174,7 +4258,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "729fd9ac-0f5a-4ead-b7e9-64b13ced1ab1")
-		(property "Reference" "F101"
+		(property "Reference" "F201"
 			(at 34.29 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4242,7 +4326,7 @@
 			)
 			(project "submarine"
 				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
-					(reference "F101")
+					(reference "F201")
 					(unit 1)
 				)
 			)
@@ -4260,7 +4344,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7a355891-7568-487d-8147-8366e193efec")
-		(property "Reference" "U1"
+		(property "Reference" "U201"
 			(at 128.27 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4341,7 +4425,7 @@
 			)
 			(project "submarine"
 				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
-					(reference "U1")
+					(reference "U201")
 					(unit 1)
 				)
 			)
@@ -4359,7 +4443,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7c3eb912-a9ed-4c09-8701-dad18c58a6bb")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG0202"
 			(at 57.15 50.165 0)
 			(hide yes)
 			(show_name no)
@@ -4423,6 +4507,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "#FLG0202")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4437,7 +4527,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "84d5096c-49b0-42d5-b7c7-3bd33479d3a3")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG0201"
 			(at 57.15 33.655 0)
 			(hide yes)
 			(show_name no)
@@ -4501,6 +4591,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "#FLG0201")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4515,7 +4611,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d67b71a-2908-4f23-940a-d1a9659d6697")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR0208"
 			(at 193.04 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -4579,6 +4675,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "#PWR0208")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4593,7 +4695,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "92de2e9b-51e4-4fb5-8816-6e263b70ac08")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR0202"
 			(at 64.77 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -4658,6 +4760,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "#PWR0202")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4672,7 +4780,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "996213a8-c1d1-418e-a1ed-4f2a9f28fc8f")
-		(property "Reference" "J101"
+		(property "Reference" "J201"
 			(at 20.32 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4692,7 +4800,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 20.32 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -4740,7 +4848,7 @@
 			)
 			(project "submarine"
 				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
-					(reference "J101")
+					(reference "J201")
 					(unit 1)
 				)
 			)
@@ -4758,7 +4866,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9cae5831-da4a-4cb7-b8eb-21db43acf2bb")
-		(property "Reference" "U2"
+		(property "Reference" "U202"
 			(at 254 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4833,6 +4941,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "U202")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4847,7 +4961,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d769182-bd14-42dd-a8ab-9adddf2eb946")
-		(property "Reference" "R1"
+		(property "Reference" "R201"
 			(at 49.53 46.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4869,7 +4983,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 45.212 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -4917,7 +5031,7 @@
 			)
 			(project "submarine"
 				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
-					(reference "R1")
+					(reference "R201")
 					(unit 1)
 				)
 			)
@@ -4935,7 +5049,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bad1fe2b-5fe4-4fbb-9235-5683e969bdce")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR0212"
 			(at 254 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4999,6 +5113,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "#PWR0212")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5013,7 +5133,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c2e20944-1b90-46ee-a599-addff5e844f9")
-		(property "Reference" "C1"
+		(property "Reference" "C203"
 			(at 142.24 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5033,7 +5153,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 146.05 34.5948 0)
 			(hide yes)
 			(show_name no)
@@ -5079,6 +5199,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "C203")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5093,7 +5219,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c8e6a208-e6d8-4982-8695-d7cad993b515")
-		(property "Reference" "C5"
+		(property "Reference" "C201"
 			(at 87.63 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5115,7 +5241,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 84.7852 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -5161,6 +5287,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "C201")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5175,7 +5307,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c939e7ab-93da-4395-8cef-52a37c5ded94")
-		(property "Reference" "C4"
+		(property "Reference" "C202"
 			(at 99.06 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5197,7 +5329,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 96.2152 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -5243,6 +5375,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "C202")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5257,7 +5395,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ca246780-222b-4bee-9a02-da2462852175")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR0211"
 			(at 233.68 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -5321,6 +5459,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "#PWR0211")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5335,7 +5479,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cdf0e5e9-1031-4df9-912b-adc95e89a04d")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR0213"
 			(at 266.7 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -5399,6 +5543,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "#PWR0213")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5413,7 +5563,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d5449a7a-c7d6-4f62-8ff6-44c10d2d5dd4")
-		(property "Reference" "C7"
+		(property "Reference" "C207"
 			(at 237.49 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5435,7 +5585,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 234.6452 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -5481,6 +5631,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "C207")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5495,7 +5651,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e329e4f0-bf6a-42a0-abef-6d3df6ed9b58")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR0210"
 			(at 228.6 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -5560,6 +5716,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "#PWR0210")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5574,7 +5736,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f0439f53-0060-48b5-bdf0-f239311ab5da")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR0209"
 			(at 195.58 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -5639,6 +5801,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "#PWR0209")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5653,7 +5821,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f576e426-87ae-4d5f-ba44-5a36892b44a8")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR0203"
 			(at 86.36 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -5718,6 +5886,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "#PWR0203")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5732,7 +5906,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f858c408-75bb-4e4d-a59d-c1ed0ea22d18")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR0214"
 			(at 271.78 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -5797,6 +5971,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "#PWR0214")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5811,7 +5991,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff3d3511-e8ab-4aab-99d4-37d2d8ba763c")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR0205"
 			(at 106.68 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5875,6 +6055,12 @@
 					(unit 1)
 				)
 			)
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/09d61907-5786-4de6-8d08-ad91c57023ab"
+					(reference "#PWR0205")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(sheet_instances
@@ -5882,5 +6068,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )

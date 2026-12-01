@@ -1583,38 +1583,77 @@
 		)
 		(uuid "f5da087a-ccf1-4d92-8460-e20c0a06ad1b")
 	)
-	(hierarchical_label "RS485_DE_RE"
+	(global_label "RS485_DE_RE"
 		(shape input)
 		(at 71.12 68.58 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "081878c2-6406-4383-8e8c-63c94660ce6f")
+		(uuid "5856131f-ee9f-4c6f-afdb-f03769c80424")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 55.2536 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
-	(hierarchical_label "RS485_TX"
+	(global_label "RS485_TX"
 		(shape input)
 		(at 71.12 73.66 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "0e61e4a8-9d8c-48ba-a742-7595362409be")
+		(uuid "6e453070-e033-4387-b590-8639bd9e78f2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 58.8821 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
-	(hierarchical_label "RS485_RX"
+	(global_label "RS485_RX"
 		(shape output)
 		(at 71.12 63.5 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "f250d75d-47b9-46d0-8739-3ef4b26da92a")
+		(uuid "935722d1-8b5c-4abd-a49f-e5f7ff54a887")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 58.5797 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1628,7 +1667,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "004bda5c-c17d-4e35-9fd1-acde3b7ae74e")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR0503"
 			(at 114.3 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -1686,6 +1725,12 @@
 			(uuid "c5cf58ed-34f8-46ed-b9a7-d15e138a3a44")
 		)
 		(instances
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/afd49ad3-a797-4e2d-9142-b84d4f9e736e"
+					(reference "#PWR0503")
+					(unit 1)
+				)
+			)
 			(project "scratch_04"
 				(path "/d3c5b169-6071-4475-aa06-660ac511ad5a"
 					(reference "#PWR03")
@@ -1706,7 +1751,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0afb9c38-6f9a-443e-9767-f87b7d3d5375")
-		(property "Reference" "U1"
+		(property "Reference" "U501"
 			(at 94.8533 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1786,6 +1831,12 @@
 			(uuid "05695ae7-ba2b-431d-b6c6-1696d728e39b")
 		)
 		(instances
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/afd49ad3-a797-4e2d-9142-b84d4f9e736e"
+					(reference "U501")
+					(unit 1)
+				)
+			)
 			(project "scratch_04"
 				(path "/d3c5b169-6071-4475-aa06-660ac511ad5a"
 					(reference "U1")
@@ -1806,7 +1857,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "388b6af9-4100-4b14-876f-e6c0c9ce00ab")
-		(property "Reference" "J2"
+		(property "Reference" "J501"
 			(at 125.73 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1828,7 +1879,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 123.19 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -1868,6 +1919,12 @@
 			(uuid "242e6be4-e9bd-4d48-b0a3-7364a5339537")
 		)
 		(instances
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/afd49ad3-a797-4e2d-9142-b84d4f9e736e"
+					(reference "J501")
+					(unit 1)
+				)
+			)
 			(project "scratch_04"
 				(path "/d3c5b169-6071-4475-aa06-660ac511ad5a"
 					(reference "J2")
@@ -1888,7 +1945,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "69a53842-191a-46e8-802c-ed3406c58a66")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR0501"
 			(at 92.71 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -1946,6 +2003,12 @@
 			(uuid "90b34df4-4994-41d5-a2b0-3259ae68e48f")
 		)
 		(instances
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/afd49ad3-a797-4e2d-9142-b84d4f9e736e"
+					(reference "#PWR0501")
+					(unit 1)
+				)
+			)
 			(project "scratch_04"
 				(path "/d3c5b169-6071-4475-aa06-660ac511ad5a"
 					(reference "#PWR01")
@@ -1966,7 +2029,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7be5f55d-932b-4852-b27d-e2727f86ee20")
-		(property "Reference" "J1"
+		(property "Reference" "J502"
 			(at 147.32 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2031,6 +2094,12 @@
 			(uuid "53184078-c743-42c5-833b-80e59b250df3")
 		)
 		(instances
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/afd49ad3-a797-4e2d-9142-b84d4f9e736e"
+					(reference "J502")
+					(unit 1)
+				)
+			)
 			(project "scratch_04"
 				(path "/d3c5b169-6071-4475-aa06-660ac511ad5a"
 					(reference "J1")
@@ -2051,7 +2120,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d057697-1193-48f2-939f-5273458dd0a6")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR0502"
 			(at 92.71 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -2109,6 +2178,12 @@
 			(uuid "d1f223aa-f229-49ed-b206-691b7b639aa5")
 		)
 		(instances
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/afd49ad3-a797-4e2d-9142-b84d4f9e736e"
+					(reference "#PWR0502")
+					(unit 1)
+				)
+			)
 			(project "scratch_04"
 				(path "/d3c5b169-6071-4475-aa06-660ac511ad5a"
 					(reference "#PWR02")
@@ -2129,7 +2204,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8dd2f23a-b03a-40a9-8e92-a40ef51ccd06")
-		(property "Reference" "C1"
+		(property "Reference" "C501"
 			(at 118.11 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2151,7 +2226,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 115.2652 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -2191,6 +2266,12 @@
 			(uuid "d70520d3-ad25-4fbc-a1cf-6fa7b33865c9")
 		)
 		(instances
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/afd49ad3-a797-4e2d-9142-b84d4f9e736e"
+					(reference "C501")
+					(unit 1)
+				)
+			)
 			(project "scratch_04"
 				(path "/d3c5b169-6071-4475-aa06-660ac511ad5a"
 					(reference "C1")
@@ -2211,7 +2292,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cced2e14-5bad-4757-8bc8-119193569908")
-		(property "Reference" "R1"
+		(property "Reference" "R501"
 			(at 120.65 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2233,7 +2314,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 116.332 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -2273,6 +2354,12 @@
 			(uuid "c20c03a0-9f4f-419c-b5d0-dd4a16daf15a")
 		)
 		(instances
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/afd49ad3-a797-4e2d-9142-b84d4f9e736e"
+					(reference "R501")
+					(unit 1)
+				)
+			)
 			(project "scratch_04"
 				(path "/d3c5b169-6071-4475-aa06-660ac511ad5a"
 					(reference "R1")
@@ -2293,7 +2380,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e89f5eb3-18a7-4f70-9e29-ecdbd06ead2e")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR0504"
 			(at 135.89 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -2351,6 +2438,12 @@
 			(uuid "1a7144a2-f3a0-418a-918b-0f56ae3499e3")
 		)
 		(instances
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5/afd49ad3-a797-4e2d-9142-b84d4f9e736e"
+					(reference "#PWR0504")
+					(unit 1)
+				)
+			)
 			(project "scratch_04"
 				(path "/d3c5b169-6071-4475-aa06-660ac511ad5a"
 					(reference "#PWR04")
@@ -2359,10 +2452,4 @@
 			)
 		)
 	)
-	(sheet_instances
-		(path "/"
-			(page "1")
-		)
-	)
-	(embedded_fonts no)
 )

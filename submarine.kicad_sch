@@ -92,7 +92,7 @@
 		(instances
 			(project "submarine"
 				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5"
-					(page "4")
+					(page "3")
 				)
 			)
 		)
@@ -139,6 +139,98 @@
 			(project "submarine"
 				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5"
 					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 149.86 69.85)
+		(size 40.64 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "afd49ad3-a797-4e2d-9142-b84d4f9e736e")
+		(property "Sheetname" "04_Communication"
+			(at 149.86 69.1384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_Communication.kicad_sch"
+			(at 149.86 95.8346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 88.9 69.85)
+		(size 43.18 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fdca96ff-3293-4271-9a63-f0c2d0616aec")
+		(property "Sheetname" "05_Peripherals"
+			(at 88.9 69.1384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_Peripherals.kicad_sch"
+			(at 88.9 95.8346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "submarine"
+				(path "/b51c386a-a987-4ff6-89e0-fc2136e99dc5"
+					(page "6")
 				)
 			)
 		)
