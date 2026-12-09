@@ -1541,7 +1541,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0367d87e-81da-4139-bec7-d318d5a88630")
-		(property "Reference" "J602"
+		(property "Reference" "J601"
 			(at 53.34 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1629,7 +1629,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0e038c36-011c-4b61-a706-ea6bd98a6d42")
-		(property "Reference" "R5"
+		(property "Reference" "R606"
 			(at 149.86 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1717,7 +1717,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "13fac379-2af3-44c8-abb5-269bdd6bcc3c")
-		(property "Reference" "R3"
+		(property "Reference" "R601"
 			(at 48.26 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1805,7 +1805,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "16443489-eca0-4cd9-9afd-e36782cf1f38")
-		(property "Reference" "J3"
+		(property "Reference" "J603"
 			(at 154.94 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1893,7 +1893,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "265a96ed-fa7d-4db8-b93d-06f32bc39c08")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR0602"
 			(at 57.15 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -1977,7 +1977,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3dbebdd2-8861-4737-a858-fa48214a9e91")
-		(property "Reference" "R2"
+		(property "Reference" "R603"
 			(at 57.15 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2065,7 +2065,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4d3f289b-370e-4530-91e6-2685ac8d1264")
-		(property "Reference" "J601"
+		(property "Reference" "J602"
 			(at 96.52 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2153,7 +2153,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "581674ad-a200-44de-9492-4332e75cec66")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR0604"
 			(at 127 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2237,7 +2237,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f93a965-e10d-4467-aaf7-d93e3e838259")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR0606"
 			(at 170.18 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2321,7 +2321,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "66af4505-a1ab-4b05-b5ff-81141913bf73")
-		(property "Reference" "C1"
+		(property "Reference" "C601"
 			(at 158.75 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2407,7 +2407,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83f13a75-aaa1-4e20-8cda-e81763f3aa53")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR0601"
 			(at 54.61 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -2491,7 +2491,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "97e1e86e-459b-4118-9ad8-1ff0ed3ef5f7")
-		(property "Reference" "R4"
+		(property "Reference" "R604"
 			(at 91.44 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2579,7 +2579,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b581ecc7-bd0b-400c-88a4-c97eafcf1063")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR0605"
 			(at 147.32 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -2663,7 +2663,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bdd5fac6-bc31-4ce9-8c2d-3d06132ee8ab")
-		(property "Reference" "Q1"
+		(property "Reference" "Q601"
 			(at 68.58 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2757,7 +2757,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d1c08bdd-1635-47af-a1e3-9cddca388e75")
-		(property "Reference" "R6"
+		(property "Reference" "R605"
 			(at 134.62 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2843,7 +2843,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dbfe9497-f529-4580-afe2-51c271ab7c1c")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR0603"
 			(at 64.77 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -2927,7 +2927,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e57f79f7-c2d1-424f-b775-c376843e9d2e")
-		(property "Reference" "R1"
+		(property "Reference" "R602"
 			(at 48.26 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3006,5 +3006,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )
