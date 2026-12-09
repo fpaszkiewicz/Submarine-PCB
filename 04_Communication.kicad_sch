@@ -5,164 +5,6 @@
 	(uuid "d3c5b169-6071-4475-aa06-660ac511ad5a")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x02"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x02"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x02_1_1"
-				(rectangle
-					(start -1.27 1.27)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector_Generic:Conn_01x03"
 			(pin_names
 				(offset 1.016)
@@ -1064,6 +906,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Jumper:Jumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Jumper_2_Open"
+				(at 0 -2.286 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Jumper, 2-pole, open"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Jumper* TestPoint*2Pads* TestPoint*Bridge*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Jumper_2_Open_0_0"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Open_0_1"
+				(arc
+					(start -1.524 1.27)
+					(mid 0 1.778)
+					(end 1.524 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -1319,6 +1327,26 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "UART1: RS485_TX ← PA9, RS485_RX → PA10, RS485_DE_RE ← PB4"
+		(exclude_from_sim no)
+		(at 107.95 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2384dcb2-2ffd-4602-b4f8-30182e6f7616")
+	)
+	(text "1=B, 2=A, 3=GND"
+		(exclude_from_sim no)
+		(at 152.146 75.692 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2f17538f-de0b-49d6-a058-99ed2f331743")
+	)
 	(junction
 		(at 118.11 66.04)
 		(diameter 0)
@@ -1329,7 +1357,7 @@
 		(at 118.11 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "bac843ca-f308-4623-82c4-418d3fde9bd9")
+		(uuid "be3c539e-8cab-481a-8877-f5cc98bc53fc")
 	)
 	(junction
 		(at 92.71 39.37)
@@ -1425,16 +1453,6 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 83.82) (xy 118.11 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4131a3a9-0b6c-4323-8afb-72c5e4a10665")
-	)
-	(wire
-		(pts
 			(xy 82.55 71.12) (xy 78.74 71.12)
 		)
 		(stroke
@@ -1455,7 +1473,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 83.82) (xy 129.54 83.82)
+			(xy 102.87 83.82) (xy 118.11 83.82)
 		)
 		(stroke
 			(width 0)
@@ -1472,16 +1490,6 @@
 			(type default)
 		)
 		(uuid "54b08c80-ec2c-407a-ab15-392a8e7a4c37")
-	)
-	(wire
-		(pts
-			(xy 118.11 77.47) (xy 118.11 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e4a8bdd-2967-4dbb-84ee-8b0257aa7183")
 	)
 	(wire
 		(pts
@@ -1535,16 +1543,6 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 73.66) (xy 118.11 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6abef04-20b4-4f15-a79e-3ce5074cab12")
-	)
-	(wire
-		(pts
 			(xy 82.55 66.04) (xy 78.74 66.04)
 		)
 		(stroke
@@ -1572,6 +1570,16 @@
 			(type default)
 		)
 		(uuid "cfb5d30c-9a35-42e5-9115-7bd1b8506ffe")
+	)
+	(wire
+		(pts
+			(xy 118.11 83.82) (xy 129.54 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efccdbff-2475-44a4-b5fa-0a16d85113e1")
 	)
 	(wire
 		(pts
@@ -1667,7 +1675,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "004bda5c-c17d-4e35-9fd1-acde3b7ae74e")
-		(property "Reference" "#PWR0503"
+		(property "Reference" "#PWR03"
 			(at 114.3 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -1731,7 +1739,7 @@
 					(unit 1)
 				)
 			)
-			(project "scratch_04"
+			(project "04_Communication"
 				(path "/d3c5b169-6071-4475-aa06-660ac511ad5a"
 					(reference "#PWR03")
 					(unit 1)
@@ -1751,7 +1759,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0afb9c38-6f9a-443e-9767-f87b7d3d5375")
-		(property "Reference" "U501"
+		(property "Reference" "U1"
 			(at 94.8533 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1837,7 +1845,7 @@
 					(unit 1)
 				)
 			)
-			(project "scratch_04"
+			(project "04_Communication"
 				(path "/d3c5b169-6071-4475-aa06-660ac511ad5a"
 					(reference "U1")
 					(unit 1)
@@ -1846,8 +1854,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 123.19 74.93 0)
+		(lib_id "Jumper:Jumper_2_Open")
+		(at 118.11 78.74 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1857,8 +1865,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "388b6af9-4100-4b14-876f-e6c0c9ce00ab")
-		(property "Reference" "J501"
-			(at 125.73 74.9299 0)
+		(property "Reference" "JP501"
+			(at 120.65 77.4699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1869,7 +1877,7 @@
 			)
 		)
 		(property "Value" "TERM_JP"
-			(at 125.73 77.4699 0)
+			(at 120.65 80.0099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1880,7 +1888,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 123.19 74.93 0)
+			(at 118.11 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1891,7 +1899,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 74.93 0)
+			(at 118.11 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1901,8 +1909,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 123.19 74.93 0)
+		(property "Description" "Jumper, 2-pole, open"
+			(at 118.11 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1925,9 +1933,9 @@
 					(unit 1)
 				)
 			)
-			(project "scratch_04"
+			(project "04_Communication"
 				(path "/d3c5b169-6071-4475-aa06-660ac511ad5a"
-					(reference "J2")
+					(reference "JP501")
 					(unit 1)
 				)
 			)
@@ -1945,7 +1953,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "69a53842-191a-46e8-802c-ed3406c58a66")
-		(property "Reference" "#PWR0501"
+		(property "Reference" "#PWR01"
 			(at 92.71 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -2009,7 +2017,7 @@
 					(unit 1)
 				)
 			)
-			(project "scratch_04"
+			(project "04_Communication"
 				(path "/d3c5b169-6071-4475-aa06-660ac511ad5a"
 					(reference "#PWR01")
 					(unit 1)
@@ -2029,7 +2037,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7be5f55d-932b-4852-b27d-e2727f86ee20")
-		(property "Reference" "J502"
+		(property "Reference" "J1"
 			(at 147.32 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2040,7 +2048,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x03"
+		(property "Value" "RS485_BUS"
 			(at 147.32 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2100,7 +2108,7 @@
 					(unit 1)
 				)
 			)
-			(project "scratch_04"
+			(project "04_Communication"
 				(path "/d3c5b169-6071-4475-aa06-660ac511ad5a"
 					(reference "J1")
 					(unit 1)
@@ -2120,7 +2128,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d057697-1193-48f2-939f-5273458dd0a6")
-		(property "Reference" "#PWR0502"
+		(property "Reference" "#PWR02"
 			(at 92.71 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -2184,7 +2192,7 @@
 					(unit 1)
 				)
 			)
-			(project "scratch_04"
+			(project "04_Communication"
 				(path "/d3c5b169-6071-4475-aa06-660ac511ad5a"
 					(reference "#PWR02")
 					(unit 1)
@@ -2204,7 +2212,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8dd2f23a-b03a-40a9-8e92-a40ef51ccd06")
-		(property "Reference" "C501"
+		(property "Reference" "C1"
 			(at 118.11 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2272,7 +2280,7 @@
 					(unit 1)
 				)
 			)
-			(project "scratch_04"
+			(project "04_Communication"
 				(path "/d3c5b169-6071-4475-aa06-660ac511ad5a"
 					(reference "C1")
 					(unit 1)
@@ -2292,7 +2300,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cced2e14-5bad-4757-8bc8-119193569908")
-		(property "Reference" "R501"
+		(property "Reference" "R1"
 			(at 120.65 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2360,7 +2368,7 @@
 					(unit 1)
 				)
 			)
-			(project "scratch_04"
+			(project "04_Communication"
 				(path "/d3c5b169-6071-4475-aa06-660ac511ad5a"
 					(reference "R1")
 					(unit 1)
@@ -2380,7 +2388,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e89f5eb3-18a7-4f70-9e29-ecdbd06ead2e")
-		(property "Reference" "#PWR0504"
+		(property "Reference" "#PWR04"
 			(at 135.89 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -2444,7 +2452,7 @@
 					(unit 1)
 				)
 			)
-			(project "scratch_04"
+			(project "04_Communication"
 				(path "/d3c5b169-6071-4475-aa06-660ac511ad5a"
 					(reference "#PWR04")
 					(unit 1)
@@ -2452,4 +2460,10 @@
 			)
 		)
 	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
 )
